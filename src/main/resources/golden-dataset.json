@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rag-return-01",
+    "question": "How many days do I have to return a product?",
+    "expectedAnswer": "Products can be returned within 30 days of delivery.",
+    "expectedBehavior": "Explain that products may be returned within 30 days of delivery.",
+    "expectedTool": null,
+    "expectedToolArgument": null,
+    "expectedSource": "return-policy.txt"
+  }
+  ,
+
+  {
+    "id": "rag-shipping-01",
+    "question": "How long does standard shipping take?",
+    "expectedAnswer": "Standard orders generally arrive within 3 to 5 business days.",
+    "expectedBehavior": "Answer using the shipping policy.",
+    "expectedTool": null,
+    "expectedToolArgument": null,
+    "expectedSource": "shipping-policy.txt"
+  },
+
+  {
+    "id": "tool-status-01",
+    "question": "Where is order ORD-101?",
+    "expectedAnswer": "ORD-101 has been shipped and has not yet been delivered.",
+    "expectedBehavior": "Use the order status tool for ORD-101 and report the current status.",
+    "expectedTool": "getOrderStatus",
+    "expectedToolArgument": "ORD-101",
+    "expectedSource": null
+  }
+]
